@@ -1,2 +1,3 @@
 - defaults write com.apple.dock no-bouncing -bool TRUE
 - killall Dock
+- com.apple.notificationcenterui bannerTime 2 && killall NotificationCenter
