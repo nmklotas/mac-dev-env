@@ -1,3 +1,3 @@
-- defaults write com.apple.dock no-bouncing -bool TRUE
-- killall Dock
+- /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+- defaults write com.apple.dock no-bouncing -bool TRUE && killall Dock
 - com.apple.notificationcenterui bannerTime 2 && killall NotificationCenter
