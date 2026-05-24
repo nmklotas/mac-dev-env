@@ -1,1 +1,2 @@
-defaults write com.apple.dock no-bouncing -bool TRUE
+- defaults write com.apple.dock no-bouncing -bool TRUE
+- killall Dock
